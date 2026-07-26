@@ -28,7 +28,7 @@ jobs:
         with:
           context: .
           push: true
-        platforms: linux/amd64,linux/arm64
-      tags: |
-        ghcr.io/prassu-sappi/skills-publish-docker-images/stackoverflown:main
-        ghcr.io/prassu-sappi/skills-publish-docker-images/stackoverflown:${{ github.sha }}
+          platforms: linux/amd64,linux/arm64
+          tags: |
+            ghcr.io/prassu-sappi/skills-publish-docker-images/stackoverflown:main
+            ghcr.io/prassu-sappi/skills-publish-docker-images/stackoverflown:${{ github.sha }}
